@@ -1,0 +1,66 @@
+{
+  "model_name": "kenvalley-churn-lgbm",
+  "model_version": "1",
+  "metrics": {
+    "roc_auc": 0.8326,
+    "f1": 0.6242,
+    "precision": 0.5365,
+    "recall": 0.746,
+    "pr_auc": 0.6407,
+    "test_rows": 1409,
+    "test_churn_rate": 0.2654
+  },
+  "top_shap_feature": "Contract_Two year",
+  "shap_importance": [
+    {
+      "feature": "Contract_Two year",
+      "mean_abs_shap": 1.0545
+    },
+    {
+      "feature": "tenure",
+      "mean_abs_shap": 0.706
+    },
+    {
+      "feature": "Contract_One year",
+      "mean_abs_shap": 0.394
+    },
+    {
+      "feature": "MonthlyCharges",
+      "mean_abs_shap": 0.3518
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "mean_abs_shap": 0.3184
+    },
+    {
+      "feature": "TotalCharges",
+      "mean_abs_shap": 0.2638
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "mean_abs_shap": 0.2428
+    },
+    {
+      "feature": "TechSupport",
+      "mean_abs_shap": 0.1591
+    },
+    {
+      "feature": "PaperlessBilling",
+      "mean_abs_shap": 0.1446
+    },
+    {
+      "feature": "OnlineSecurity",
+      "mean_abs_shap": 0.1411
+    }
+  ],
+  "gates": {
+    "roc_auc_threshold": 0.82,
+    "f1_threshold": 0.58,
+    "results": {
+      "roc_auc": true,
+      "f1": true,
+      "shap_causal": true
+    },
+    "all_passed": true
+  }
+}
